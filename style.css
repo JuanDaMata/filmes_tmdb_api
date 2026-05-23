@@ -20,11 +20,14 @@ h1 {
 
 .movies-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
   gap: 1.5rem;
 }
 
 .card {
+  display: flex;
+  flex-direction: column;
+
   text-align: center;
   background-color: #1a1a1a;
   border-radius: 8px;
@@ -42,26 +45,37 @@ h1 {
 }
 
 .card-info {
-  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 0.65rem;
 }
 
 .card-info h3 {
   font-size: 1rem;
-  margin-bottom: 1rem;
+  margin: 1rem 0;
 }
 
 .card-info h4 {
   font-size: 0.9rem;
-  margin-bottom: 0.4rem;
+  margin: 0.4rem 0;
   color: #e50914;
 }
 
 .card-info p {
   font-size: 0.85rem;
-  margin-bottom: 0.5rem;
+  max-width: 250px;
+  margin: 0.8rem 0;
+}
+
+.sem-descricao {
+  font-size: 0.9rem;
+  margin: 1rem 0;
+  color: #e50914;
 }
 
 .card-info span {
+  margin-top: auto;
   font-size: 0.8rem;
   color: #f5c518;
 }
